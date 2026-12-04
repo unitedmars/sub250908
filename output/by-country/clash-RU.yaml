@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇭 TH 01 (家宽) - xiaohe
+- name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   type: vless
-  server: 188.114.97.1
+  server: 5.23.53.44
   port: 443
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: orc.a56.me
+  servername: baza221.wba-pn.ru
   network: ws
   ws-opts:
-    path: /cdnws
+    path: /
     headers:
-      Host: orc.a56.me
+      Host: 5.23.53.44
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇭 TH 01 (家宽) - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇭 TH 01 (家宽) - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
 rules:
 - MATCH,PROXIES
